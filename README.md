@@ -1,5 +1,14 @@
 # PS Client Care — Módulo para PrestaShop
 
+<!-- emmakex-portfolio-overview:v1 -->
+> **EN:** PrestaShop customer support module for order-related issues and shipment tracking (beta).
+>
+> **ES:** Módulo PrestaShop de atención al cliente, incidencias de pedidos y seguimiento de envíos (beta).
+
+[Public portfolio](https://github.com/Emmakex/Emmakex/blob/main/docs/PORTFOLIO.md) · [Documentation standard](https://github.com/Emmakex/Emmakex/blob/main/docs/DOCUMENTATION_STANDARD.md)
+<!-- /emmakex-portfolio-overview -->
+
+
 Módulo independiente de atención al cliente: incidencias asociadas a pedidos y seguimiento manual de envíos.
 
 ## Alcance de la primera beta (v0.1.0)
